@@ -1,0 +1,9 @@
+2026-04-23 01:45:10,390 - INFO - Starting Consumer...
+Traceback (most recent call last):
+  File "consumer_hdfs.py", line 82, in <module>
+    main()
+  File "consumer_hdfs.py", line 53, in main
+    result = subprocess.run("hdfs dfs -ls /", shell=True, capture_output=True)
+  File "/usr/local/lib/python3.6/subprocess.py", line 423, in run
+    with Popen(*popenargs, **kwargs) as process:
+TypeError: __init__() got an unexpected keyword argument 'capture_output'
